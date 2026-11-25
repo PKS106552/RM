@@ -1,0 +1,54 @@
+{
+  "dataset_note": "Synthetic demonstration data; results are not evidence of real-world performance.",
+  "evaluation_scope": "One chronological holdout from one simulated day; adjacent minutes and leak events are not independent evaluation samples.",
+  "train_fraction_percent": 70,
+  "random_seed": 81,
+  "package_versions": {
+    "python": "3.13.14",
+    "numpy": "2.5.5",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "scikit_learn": "1.6.1"
+  },
+  "rows_total": 1440,
+  "train_rows_chronological": 1008,
+  "test_rows_chronological": 432,
+  "train_start": "2026-10-01T00:00:00",
+  "train_end": "2026-10-01T16:47:00",
+  "test_start": "2026-10-01T16:48:00",
+  "test_end": "2026-10-01T23:59:00",
+  "test_leak_rows": 90,
+  "test_leak_events": 1,
+  "detected_test_leak_events": 1,
+  "event_recall": 1.0,
+  "accuracy": 0.9629629629629629,
+  "balanced_accuracy": 0.9111111111111111,
+  "precision": 1.0,
+  "recall": 0.8222222222222222,
+  "specificity": 1.0,
+  "f1_score": 0.9024390243902439,
+  "confusion_matrix_labels_order": [
+    "normal",
+    "leak"
+  ],
+  "confusion_matrix": [
+    [
+      342,
+      0
+    ],
+    [
+      16,
+      74
+    ]
+  ],
+  "feature_importance": {
+    "flow_lps": 0.4636402398293523,
+    "pressure_m": 0.3654580705934069,
+    "pressure_rolling_std": 0.12816882960430942,
+    "pressure_change": 0.014873458060834805,
+    "flow_deviation": 0.012206494192228417,
+    "pressure_deviation": 0.010894677678214153,
+    "flow_change": 0.0047582300416541086
+  },
+  "feature_importance_note": "Random Forest impurity-based importance is descriptive, not causal."
+}
